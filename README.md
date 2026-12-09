@@ -1,6 +1,6 @@
-### Brandon Scott Arbuthnot — Web3 Core Engineer
+### Brandon Scott Arbuthnot — Web3 & Edge Systems Engineer
 
-Building human-readable, privacy-preserving multichain wallet infrastructure across **Bitcoin, Ethereum, Solana, Zcash, Cardano, Polkadot, Filecoin, and Sui** (`C++` · `TypeScript` · `Python` · `Rust` · `Move`).
+Building human-readable, privacy-preserving multichain wallets, **x402** agentic payment rails, and edge-native MPC infrastructure across **Cloudflare Workers**, **Chromium / Brave**, and **Bitcoin, Ethereum, Solana, Zcash, Cardano, Polkadot, Filecoin & Sui** (`C++` · `TypeScript` · `Python` · `Rust` · `Move`).
 
 #### Open Source & Protocol Work
 - **Brave Wallet (`brave/brave-core`, C++ / Mojo / TypeScript)**
@@ -9,6 +9,10 @@ Building human-readable, privacy-preserving multichain wallet infrastructure acr
   - Brave Pay RFC & C++20 prototypes (`x402` EIP-3009 + EIP-5564 stealth checkout): [Issue #62625](https://github.com/brave/brave-browser/issues/62625) · [x402 RFC](https://gist.github.com/arbuthnot-eth/fa45139fa977f8ece5a83efbee2106ef) · [Stealth RFC](https://gist.github.com/arbuthnot-eth/cda930e5cf116f92b0f0c083cd0a6df1)
 - **ENS (Merged)** — Sui (`SLIP-44 784`) encoding/decoding & ENS Manager App support: [address-encoder#409](https://github.com/ensdomains/address-encoder/pull/409) · [ens-app-v3#1045](https://github.com/ensdomains/ens-app-v3/pull/1045)
 - **SuiNS (Merged)** — Parent-authorized expired subdomain pruning in Move: [suins-contracts#356](https://github.com/MystenLabs/suins-contracts/pull/356)
-- **Passki ([passki.xyz](https://passki.xyz))** — Privacy-first mainnet wallet & identity stack: native BTC, SOL & ETH from one Sui account via IKA 2PC-MPC dWallets, WebAuthn Passkeys/PRF (Samsung Pass & Sui SIP-9), Seal threshold encryption on Walrus, Pedersen shielded transfers, and `x402` checkout ([repo](https://github.com/arbuthnot-eth/passki))
+
+#### Edge Infrastructure, `x402` & Applied Cryptography
+- **Passki ([passki.xyz](https://passki.xyz))** — GitHub-style repo sharing for keyless multichain wallets, Seal-encrypted Walrus state & AI agents on **Cloudflare Workers** (**19 SQLite-backed Durable Objects**, `CompiledWasm` IKA 2PC-MPC, `Smart Placement`, Rate Limiting, Observability, Cron Triggers, zkLogin MCP servers & `x402` gas-sponsored checkout): [arbuthnot-eth/passki](https://github.com/arbuthnot-eth/passki)
+- **Agentic Payments (`x402`)** — Claude Code `x402` plugin ([x402-claude-plugin](https://github.com/arbuthnot-eth/x402-claude-plugin)) · Sui `x402` tooling ([x402-sui](https://github.com/arbuthnot-eth/x402-sui)) · Zero-fee Brave Sui USDC wallet + C++/Rust FFI core ([brave-sui-usdc](https://github.com/arbuthnot-eth/brave-sui-usdc))
+- **Cryptography & Identity R&D** — Batch threshold encryption WASM bench on Boneh/Nema/Roy/Tas ePrint 2026/674 ([darkrai](https://github.com/arbuthnot-eth/darkrai)) · Cryptographic SuiNS identity proofs ([SUIAMI](https://github.com/arbuthnot-eth/SUIAMI)) · On-chain Move oracle ([Sibyl](https://github.com/arbuthnot-eth/Sibyl))
 
 **Links:** [passki.xyz](https://passki.xyz) · [LinkedIn](https://www.linkedin.com/in/brandon-arbuthnot-19595231a) · [X @brando_sui](https://x.com/brando_sui)

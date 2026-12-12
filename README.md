@@ -26,7 +26,7 @@ Public, reviewable work on **Brave Wallet** and Brave Pay:
 - **SuiNS (Merged)** — Parent-authorized expired subdomain pruning in Move: [suins-contracts#356](https://github.com/MystenLabs/suins-contracts/pull/356)
 
 #### Edge Infrastructure, `x402` & Applied Cryptography
-- **Passki ([passki.xyz](https://passki.xyz))** — GitHub-style repo sharing for keyless multichain wallets, Seal-encrypted Walrus state & AI agents on **Cloudflare Workers** (**19 SQLite-backed Durable Objects**, `CompiledWasm` IKA 2PC-MPC, `Smart Placement`, Rate Limiting, Observability, Cron Triggers, zkLogin MCP servers & `x402` gas-sponsored checkout): [arbuthnot-eth/passki](https://github.com/arbuthnot-eth/passki)
+- **Passki ([passki.xyz](https://passki.xyz))** — passkey wallet with one free multichain name (Sui, Ethereum, Base, Solana, Bitcoin, TRON), ML-DSA-65 post-quantum signing on Sui mainnet, Sign in with Passki and ERC-5564 stealth; backends on Cloudflare: [arbuthnot-eth/passki](https://github.com/arbuthnot-eth/passki)
 - **Agentic Payments (`x402`)** — Claude Code `x402` plugin ([x402-claude-plugin](https://github.com/arbuthnot-eth/x402-claude-plugin)) · Sui `x402` tooling ([x402-sui](https://github.com/arbuthnot-eth/x402-sui)) · Zero-fee Brave Sui USDC wallet + C++/Rust FFI core ([brave-sui-usdc](https://github.com/arbuthnot-eth/brave-sui-usdc))
 - **Identity & On-Chain Infrastructure** — Cryptographic SuiNS identity proofs ([SUIAMI](https://github.com/arbuthnot-eth/SUIAMI)) · On-chain Move oracle ([Sibyl](https://github.com/arbuthnot-eth/Sibyl)) · Cloudflare Workers + remote MCP server ([Veritas](https://github.com/arbuthnot-eth/Veritas))
 
